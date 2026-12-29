@@ -431,7 +431,7 @@ int alignCrdVel(t_align *align,float *crdRef,float *velRef,float *crdSys,float *
     float refCOM[3];
     float refCOMvel[3];
     float halfBox[3];
-    float pbcJump[0];
+    float pbcJump[3];
     float *crdPtr;
 
     align->crdRef=crdRef;
@@ -486,7 +486,7 @@ int alignCrd(t_align *align,float *crdRef,float *crdSys,float *box) {
     int i;
     float refCOM[3];
     float halfBox[3];
-    float pbcJump[0];
+    float pbcJump[3];
     float *crdPtr;
 
     align->crdRef=crdRef;
